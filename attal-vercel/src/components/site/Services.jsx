@@ -1,3 +1,4 @@
+
 import Eyebrow from "@/components/site/Eyebrow";
 import Reveal from "@/components/site/Reveal";
 
@@ -5,6 +6,7 @@ const SERVICES = [
   { title: "Annual Statutory Accounts", description: "Year-end accounts for limited companies, prepared and filed on time." },
   { title: "Corporation Tax", description: "Corporation Tax returns prepared and submitted to HMRC." },
   { title: "Self Assessment", description: "Tax returns for sole traders and landlords." },
+  { title: "Making Tax Digital (MTD) for Income Tax", description: "Support with Making Tax Digital requirements, digital record keeping and quarterly income tax updates to HMRC." },
   { title: "VAT", description: "Registration, returns and practical advice." },
   { title: "Bookkeeping & Management Accounts", description: "Up to date records and clear figures you can make decisions with." },
   { title: "Payroll Services", description: "Payslips, pensions and RTI submissions handled for you." },
