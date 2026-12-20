@@ -73,7 +73,10 @@ export default function Footer() {
             </p>
             <ul className="mt-5 space-y-3 text-sm text-white/70">
               <li>
-                <a href="tel:+447708996171" className="transition-colors duration-300 hover:text-white">
+                <a
+                  href="tel:+447708996171"
+                  className="transition-colors duration-300 hover:text-white"
+                >
                   07708 996171
                 </a>
               </li>
@@ -95,17 +98,34 @@ export default function Footer() {
                 Buckinghamshire HP9 2HN
               </li>
             </ul>
+
             <a
               href="#contact"
               className="mt-7 inline-flex rounded-none bg-brand-blue px-5 py-3 text-[10px] font-bold uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:bg-white hover:text-brand-navy"
             >
               Request a free consultation
             </a>
+
+            <div className="mt-10 border-t border-white/10 pt-6">
+              <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-sky">
+                Accounting software
+              </p>
+              <img
+                src="/FreeAgent_Logo_Master_Blue70_RGB.png"
+                alt="FreeAgent accounting software"
+                className="mt-4 h-auto w-36 object-contain"
+              />
+              <p className="mt-3 max-w-xs text-xs leading-relaxed text-white/45">
+                Supporting clients using FreeAgent accounting software.
+              </p>
+            </div>
           </div>
         </div>
 
         <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs tracking-wide text-white/45">© 2026 Attal Accountants</p>
+          <p className="text-xs tracking-wide text-white/45">
+            © 2026 Attal Accountants
+          </p>
           <p className="text-xs tracking-wide text-white/35">
             Accountancy services for UK businesses
           </p>
