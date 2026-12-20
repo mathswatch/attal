@@ -15,7 +15,7 @@ const SERVICE_LINKS = [
   "VAT Returns & Advice",
   "Bookkeeping & Management Accounts",
   "Payroll Services",
-  "Companies House Filings"
+  "Companies House Filings",
   "Making Tax Digital (MTD) for Income Tax",
 ];
 
